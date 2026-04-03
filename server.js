@@ -23,7 +23,8 @@ const allowedOrigins = [
   'http://localhost:3000',
   process.env.FRONTEND_URL,
   'https://savoria-frontend-blond.vercel.app',
-  'https://savoria.ansumanjena.in'
+  'https://savoria.ansumanjena.in',
+  'https://savoria-frontend-chi.vercel.app/'
 ].filter(Boolean);
 
 app.use(cors({
